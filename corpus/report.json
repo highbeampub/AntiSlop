@@ -1,6 +1,6 @@
 {
   "cutoff": "2021-12-31T00:00:00Z",
-  "totalLines": 110613,
+  "totalLines": 51825,
   "units": [
     {
       "dir": "rust-book",
@@ -12,7 +12,7 @@
         "NEUTRAL": {
           "banned phrase": 16,
           "banned opener": 8,
-          "heading-dependent-opener": 3
+          "heading-dependent-opener": 4
         },
         "STRICT": {
           "banned phrase": 16,
@@ -21,13 +21,13 @@
           "banned opener": 8,
           "contrast-slop": 2,
           "inline-header-bullet": 6,
-          "heading-dependent-opener": 3,
+          "heading-dependent-opener": 4,
           "ellipsis": 1
         }
       },
       "docsWithFinding": {
-        "NEUTRAL": 19,
-        "STRICT": 30
+        "NEUTRAL": 20,
+        "STRICT": 31
       },
       "sourceId": "rust-book"
     },
@@ -41,7 +41,7 @@
         "NEUTRAL": {
           "banned phrase": 4,
           "invisible-unicode": 6,
-          "heading-dependent-opener": 3,
+          "heading-dependent-opener": 5,
           "arrow-symbol": 4
         },
         "STRICT": {
@@ -51,14 +51,14 @@
           "contrast-slop": 3,
           "invisible-unicode": 6,
           "reversed-antithesis": 11,
-          "heading-dependent-opener": 3,
+          "heading-dependent-opener": 5,
           "arrow-symbol": 4,
           "ellipsis": 1
         }
       },
       "docsWithFinding": {
-        "NEUTRAL": 9,
-        "STRICT": 22
+        "NEUTRAL": 11,
+        "STRICT": 23
       },
       "sourceId": "k8s-concepts"
     },
@@ -71,8 +71,8 @@
       "counts": {
         "NEUTRAL": {
           "invisible-unicode": 120,
+          "heading-dependent-opener": 4,
           "bold-overuse": 2,
-          "heading-dependent-opener": 2,
           "banned opener": 1,
           "demonstrative-heading": 1
         },
@@ -80,17 +80,17 @@
           "em-dash": 37,
           "invisible-unicode": 120,
           "ellipsis": 16,
+          "heading-dependent-opener": 4,
           "reversed-antithesis": 3,
           "bold-overuse": 2,
-          "heading-dependent-opener": 2,
           "contrast-slop": 2,
           "banned opener": 1,
           "demonstrative-heading": 1
         }
       },
       "docsWithFinding": {
-        "NEUTRAL": 20,
-        "STRICT": 27
+        "NEUTRAL": 21,
+        "STRICT": 28
       },
       "sourceId": "mdn-guides"
     },
@@ -123,32 +123,6 @@
         "STRICT": 26
       },
       "sourceId": "wikipedia"
-    },
-    {
-      "dir": "gutenberg",
-      "role": "control",
-      "label": "gutenberg",
-      "files": 5,
-      "lines": 58788,
-      "counts": {
-        "NEUTRAL": {
-          "banned phrase": 30,
-          "invisible-unicode": 2
-        },
-        "STRICT": {
-          "banned phrase": 30,
-          "reversed-antithesis": 163,
-          "contrast-slop": 24,
-          "em-dash": 2226,
-          "ellipsis": 51,
-          "invisible-unicode": 2
-        }
-      },
-      "docsWithFinding": {
-        "NEUTRAL": 5,
-        "STRICT": 5
-      },
-      "sourceId": "gutenberg"
     },
     {
       "dir": "gpt-wiki-intro-human",
