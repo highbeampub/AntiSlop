@@ -223,22 +223,8 @@
     },
     "hc3-eli5": {
       "kind": "hf-paired",
-      "license": "CC-BY-SA-4.0",
-      "files": 300,
-      "pairs": 150,
-      "detail": "150 pairs from Hello-SimpleAI/HC3/reddit_eli5",
-      "dirs": [
-        {
-          "dir": "hc3-eli5-human",
-          "role": "paired-human",
-          "label": "hc3-eli5 (human)"
-        },
-        {
-          "dir": "hc3-eli5-machine",
-          "role": "slop",
-          "label": "hc3-eli5 (machine)"
-        }
-      ]
+      "error": "404 Not Found for https://datasets-server.huggingface.co/rows?dataset=Hello-SimpleAI%2FHC3&config=reddit_eli5&split=train&offset=0&length=100",
+      "files": 0
     },
     "ghostbuster": {
       "kind": "github-paired",
